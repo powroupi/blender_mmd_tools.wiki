@@ -1,11 +1,14 @@
 Welcome to the blender_mmd_tools wiki!
 
-[Documentation](https://github.com/powroupi/blender_mmd_tools/wiki/Documentation)
+### Documents
+* [Documentation](https://github.com/powroupi/blender_mmd_tools/wiki/Documentation)
 
-[Translations](https://github.com/powroupi/blender_mmd_tools/wiki/Translations)
+* [Documentation (Japanese)](https://github.com/powroupi/blender_mmd_tools/wiki/Documentation.ja)
 
-[Japanese Documentation](https://github.com/powroupi/blender_mmd_tools/wiki/Documentation.ja)
+* [Translations](https://github.com/powroupi/blender_mmd_tools/wiki/Translations)
 
-[Links to mmd_tools Tutorials](https://github.com/powroupi/blender_mmd_tools/wiki/Links-to-mmd_tools-Tutorials)
+### Tutorials
+* [Links to mmd_tools Tutorials](https://github.com/powroupi/blender_mmd_tools/wiki/Links-to-mmd_tools-Tutorials)
 
-~[Interface Notes (old)](https://github.com/powroupi/blender_mmd_tools/wiki/interface-notes)~
+### Suggestions
+* ~[Interface Notes (old)](https://github.com/powroupi/blender_mmd_tools/wiki/interface-notes)~
