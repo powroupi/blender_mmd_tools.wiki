@@ -8,7 +8,7 @@ _このドキュメントは[[Documentation]]の日本語版です。Wikiから�
 
 **MMD Tools** はMikuMikuDance関連のモデルとモーションデータをインポート/エクスポートするためのBlenderアドオンです。このアドンは開発中であり、現在(2016/11/08)も開発は進んでいます。mmd_toolsの開発ブランチからのダウンロードを推奨します。
 以下のURLから利用できます。
-https://github.com/powroupi/blendermmdtools/archive/dev_test.zip 
+https://github.com/powroupi/blender_mmd_tools/archive/dev_test.zip 
 
 # Installation / インストール
 
