@@ -15,3 +15,6 @@ https://github.com/powroupi/blender_mmd_tools
 Direct download link:
 
 https://github.com/powroupi/blender_mmd_tools/archive/dev_test.zip
+
+The Blender manual page about installing an add-on:
+https://docs.blender.org/manual/en/dev/preferences/addons.html
