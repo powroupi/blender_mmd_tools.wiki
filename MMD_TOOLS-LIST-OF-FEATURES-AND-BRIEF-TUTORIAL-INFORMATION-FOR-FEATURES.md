@@ -70,6 +70,9 @@ Viewing and editing of the PMX MMD properties of a bone - Yes
 Viewing and editing of the MMD properties of a Rigid Body or a Constraint - Yes
 (Select the name of a Rigid Body or a Joint in the Rigid Body or Constraint panel of the mmd_tools panel. The MMD properties of that Rigid Body or Joint will then appear under the Object tab of the Properties Window. When you edit the mmd_tools custom properties, the related Blender properties will automatically be updated. When you edit the Blender properties, however, the related mmd_tools PMX custom properties will NOT be automatically updated.)
 
+Adding and editing physics rigid bodies and joints - Yes
+(Rigid Bodies panel, Joints panel of mmd_tools)
+
 4. MMD_TOOLS MODEL SCALING/RESIZING FEATURES
 
 Resizing a pmd or pmx model after importing it into Blender:
