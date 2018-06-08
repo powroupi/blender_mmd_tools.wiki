@@ -18,3 +18,6 @@ https://github.com/powroupi/blender_mmd_tools/archive/dev_test.zip
 
 The Blender manual page about installing an add-on:
 https://docs.blender.org/manual/en/dev/preferences/addons.html
+
+Note that after you install or re-install mmd_tools, you need to set the path to the MMD Tools Shared Toon Texture Folder:  
+https://github.com/powroupi/blender_mmd_tools/wiki/Mmd-Tools-Shared-Toon-Texture-Folder
