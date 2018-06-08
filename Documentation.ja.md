@@ -619,7 +619,7 @@ Blender and MMD do not use the same precision for their data.  This can lead to 
 BlenderとMMDはデータに同じ精度を使用しません_(訳注: 座標やサイズなどの数値型の精度のこと)_。
 これは位置のわずかなズレにつながる可能性があります。これらのズレは通常小さすぎて意味を持ちませんが、ミラーリング(対称性)を壊すのには十分です。
 
-## Export as previewed / プレビューとしてのエクスポート
+## Export as previewed / プレビューと同じようにエクスポート
 	
 <!--
 In general, mmd_tools will attempt to export a model as it is displayed in the preview.  Shapekeys and modifiers that are previewed, but not necessarily applied, may affect an exported mesh.  However, in some situations, unapplied modifiers may not export properly.  If you find this to be the case, you may need to apply the modifier.  Unfortunately, this will require deleting all shape keys from the relevant object, and then recreating a Basis shapekey after the modifier application to enable export.
