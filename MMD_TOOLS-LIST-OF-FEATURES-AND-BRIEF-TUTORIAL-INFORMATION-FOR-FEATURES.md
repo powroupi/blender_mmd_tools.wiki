@@ -1,6 +1,6 @@
 mmd_tools Blender add-on (powroupi fork) list of features:
 
-CATEGORIES OF FEATURES OF MMD_TOOLS (POWROUPI FORK):
+## CATEGORIES OF FEATURES OF MMD_TOOLS (POWROUPI FORK):
 
 1. WHICH FILE FORMATS CAN BE IMPORTED AND EXPORTED BY NND_TOOLS
 2. MMD_TOOLS PRESERVATION OF MODEL DATA WHEN IMPORTING AND EXPORTING
@@ -14,7 +14,7 @@ CATEGORIES OF FEATURES OF MMD_TOOLS (POWROUPI FORK):
 10. MMD_TOOLS SUPPORT FOR EDITING, POSING OR ANIMATING ADVANCED MORPHS (MATERIAL MORPHS, BONE POSE MORPHS, UV MORPHS, GROUP MORPHS)
 11. MMD_TOOLS MODEL JAPANESE TO ENGLISH TRANSLATION FEATURES
 
-1. WHICH FILE FORMATS CAN BE IMPORTED AND EXPORTED BY NND_TOOLS
+## 1. WHICH FILE FORMATS CAN BE IMPORTED AND EXPORTED BY NND_TOOLS
 
 imports: pmx, pmd, vmd, vpd - Yes
 exports: pmx, vmd, vpd - Yes
@@ -40,7 +40,7 @@ Import of .vpd files Yes.
 Export of .vpd files Yes.
 
 
-2. MMD_TOOLS PRESERVATION OF MODEL DATA WHEN IMPORTING AND EXPORTING
+## 2. MMD_TOOLS PRESERVATION OF MODEL DATA WHEN IMPORTING AND EXPORTING
 
 Dual/bilingual naming of PMD and PMX bones and PMX materials is preserved and will be re-exported when a previously imported PMX or PMD model is exported from Blender - Yes
 
@@ -51,7 +51,7 @@ Ability to import SDEF to, and export SDEF from, Blender. Blender does not suppo
 Ability to import and re-export physics objects correctly. Yes.
 
 
-3. MMD_TOOLS MODEL EDITING FEATURES
+## 3. MMD_TOOLS MODEL EDITING FEATURES
 
 Imported shape keys can be edited, renamed, re-ordered and then re-exported from Blender with their data intact - Yes (with "Morph Tools" panel)
 
@@ -73,7 +73,7 @@ Viewing and editing of the MMD properties of a Rigid Body or a Constraint - Yes
 Adding and editing physics rigid bodies and joints - Yes  
 (Using the Rigid Bodies panel and Joints panel of mmd_tools. With a Rigid Body selected, its settings can be viewed and edited under the Object tab of Blender's Properties Window, in the [MMD Rigid Body] panel. With a Joint selected, its settings can be viewed and edited under the Object tab of Blender's Properties Window, in the [MMD Joint] panel.)
 
-4. MMD_TOOLS MODEL SCALING/RESIZING FEATURES
+## 4. MMD_TOOLS MODEL SCALING/RESIZING FEATURES
 
 Resizing a pmd or pmx model after importing it into Blender:
 You need to do that manually. Scale the root empty object, with "Individual Origins" as the center of scaling. Then apply the scale: Select Object, Apply, Scale.
@@ -90,7 +90,7 @@ Resizing a pmd or pmx model when importing it into Blender:
 You can choose a model's scale when creating it:
 (Click [Create Model] button. You can set a Scale value in the dialog box which appears.)
 
-5. MMD_TOOLS MODEL DISPLAY AND RENDERING FEATURES
+## 5. MMD_TOOLS MODEL DISPLAY AND RENDERING FEATURES
 
 Correct display of an MMD model's ambient color in Blender - No (crudely approximate)
 Correct display of an MMD model's toon textures in Blender - No
@@ -107,7 +107,7 @@ Convert materials for Blender's Cycles render engine - Yes
 Toggle the visibility on and off of Mesh, Armature, Rigid Bodies, Joints, Rigid Body names, Joint names, Toon Textures, Sphere Textures - Yes.
 (Using the MMD Display panel, which is located on the bottom right side of the 3D View in the 3D View Properties panel)
 
-6. MMD_TOOLS MODEL ANIMATION FEATURES
+## 6. MMD_TOOLS MODEL ANIMATION FEATURES
 
 Physics animation in Blender. Yes 
 (Click on the Physics [Build] button, before rendering a physics animation of the MMD model in Blender. The Physics [Clean] button reverses the Physics [Build] operation. If you want to edit the MMD model in Blender and then export it from Blender, you should not [Build] its Physics or you should [Clean] the Physics from it before exporting it.)
@@ -116,7 +116,7 @@ Editing and animating of PMX append Rotation and append Movement constraints in 
 (Click on Bone Constraints [Apply] to create the Blender constraints which are needed to animate these append Rotation and append Movement constraints. When you import a PMX model into Blender with mmd_tools, these constraints are automatically created, so you only need to use the Bone Constraints [Apply] button if you have edited these appends in Blender. Bone Constraints [Clean] reverses this operation and removes the Blender constraints for the PMX append Rotation and append Movement properties.)
 
 
-7. MMD_TOOLS MODEL CREATION AND CONVERSION FEATURES
+## 7. MMD_TOOLS MODEL CREATION AND CONVERSION FEATURES
 
 Convert a model to an MMD model. Yes. 
 ([Convert Model] button, with armature object selected to be the active object)
@@ -133,13 +133,13 @@ If you want to convert a model to MMD which has no armature:
 2. Click on the mmd_tools [Attach Meshes to Model] button.)
 
 
-8. MMD_TOOLS MODEL AUTOMATIC ERROR CORRECTION FEATURES
+## 8. MMD_TOOLS MODEL AUTOMATIC ERROR CORRECTION FEATURES
 
 Automatic correction of PMX model errors - Yes, but not all errors.
 (When you import a pmd or pmx model into Blender, you can choose these import options: "Clean Model", "Fix IK Links", "Remove Doubles". These import options can automatically fix some, but not all, model errors of the imported model.)
 
 
-9. MMD_TOOLS CAMERA FEATURES
+## 9. MMD_TOOLS CAMERA FEATURES
 
 Converting a Blender Camera to an MMD camera - Yes
 (At the bottom of the Camera's Object tab in the Properties Windows is an "MMD Camera Tools" panel with a "Convert" button. What is an "MMD camera"? An MMD camera is an empty object which is parent of a Blender camera. When importing or exporting VMD camera animations, this "MMD camera" empty object is animated, instead of a Blender camera.)
@@ -154,7 +154,7 @@ Control the MMD camera with controls similar the camera controls of MikuMikuDanc
 (After clicking on the Convert button, click OK and these camera controls will appear in this same "MMD Camera Tools" panel, under the camera's object tab in Blender's Properties window.)
 
 
-10. MMD_TOOLS SUPPORT FOR EDITING, POSING OR ANIMATING ADVANCED MORPHS (MATERIAL MORPHS, BONE POSE MORPHS, UV MORPHS, GROUP MORPHS)
+## 10. MMD_TOOLS SUPPORT FOR EDITING, POSING OR ANIMATING ADVANCED MORPHS (MATERIAL MORPHS, BONE POSE MORPHS, UV MORPHS, GROUP MORPHS)
 
 The data of these morphs is preserved and will be re-exported when a previously imported PMX model is exported from Blender:
 UV morphs - Yes
@@ -194,7 +194,7 @@ VMD export of animated group morphs - Yes
 VMD export of animated Material morphs - No
 
 
-11. MMD_TOOLS MODEL JAPANESE TO ENGLISH TRANSLATION FEATURES
+## 11. MMD_TOOLS MODEL JAPANESE TO ENGLISH TRANSLATION FEATURES
 
 Mass translation and adding of English names to an MMD model. Yes. (Translation button)
 
