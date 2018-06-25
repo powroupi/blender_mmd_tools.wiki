@@ -9,3 +9,16 @@ https://github.com/powroupi/blender_mmd_tools/wiki/Mmd-Tools-Shared-Toon-Texture
 MMD Tools List of Features (with brief tutorial information for each feature)  
 https://github.com/powroupi/blender_mmd_tools/wiki/MMD_TOOLS-LIST-OF-FEATURES-AND-BRIEF-TUTORIAL-INFORMATION-FOR-FEATURES
 
+Tutorial: How to convert BVH to VMD  
+https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial:-How-to-convert-BVH-to-VMD
+
+1 MMD unit in real world units  
+https://github.com/powroupi/blender_mmd_tools/wiki/1-MMD-unit-in-real-world-units
+
+Tutorial: How to convert a 3D character model to MMD, (using mmd_tools (powroupi fork) Blender add-on and mmd_tools_helper Blender add-on)  
+https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial:-How-to-convert-a-3D-character-model-to-MMD
+
+
+
+
+
