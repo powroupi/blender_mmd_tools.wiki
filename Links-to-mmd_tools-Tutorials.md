@@ -15,7 +15,7 @@ https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial:-How-to-convert-BVH-
 1 MMD unit in real world units  
 https://github.com/powroupi/blender_mmd_tools/wiki/1-MMD-unit-in-real-world-units
 
-Tutorial: How to convert a 3D character model to MMD, (using mmd_tools (powroupi fork) Blender add-on and mmd_tools_helper Blender add-on)  
+Tutorial: How to convert a 3D character model to MMD (using mmd_tools (powroupi fork) Blender add-on and mmd_tools_helper Blender add-on)  
 https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial:-How-to-convert-a-3D-character-model-to-MMD
 
 
