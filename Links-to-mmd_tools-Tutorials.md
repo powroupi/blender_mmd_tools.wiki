@@ -18,7 +18,7 @@ https://github.com/powroupi/blender_mmd_tools/wiki/1-MMD-unit-in-real-world-unit
 Tutorial: How to convert a 3D character model to MMD (using mmd_tools (powroupi fork) Blender add-on and mmd_tools_helper Blender add-on)  
 https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial:-How-to-convert-a-3D-character-model-to-MMD
 
-
-
+Tutorial: mmd_tools model translation feature
+https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial-mmd_tools-model-translation-feature
 
 
