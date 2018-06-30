@@ -1,6 +1,21 @@
 ![user_preferences](https://user-images.githubusercontent.com/10057979/40235773-491f8040-5a79-11e8-9308-76ffae514e90.jpg)
 
-Notes about installing mmd_tools:
+## How to download and install mmd_tools:
+
+1. Download the mmd_tools add-on (powroupi fork) from here:
+
+	mmd_tools direct download  
+	https://github.com/powroupi/blender_mmd_tools/archive/dev_test.zip
+
+	mmd_tools main page  
+	https://github.com/powroupi/blender_mmd_tools
+
+	mmd_tools issues/bug reports  
+	https://github.com/powroupi/blender_mmd_tools/issues
+
+2. In the unzipped folder is a folder called mmd_tools. Copy the mmd_tools folder into Blender's scripts/add-ons folder. After opening Blender, click File, User Preferences. In User Preferences, Add-ons, Object, find the Object:mmd_tools add_on and click to put a checkmark in the little box beside it and to enable it. Beside where it says "Shared Toon Texture Folder", navigate to, and select, the Data directory of MikuMikuDance, so that the standard MMD toon textures will be used with your imported MMD models. Click "Save User Preferences" before exiting out of User Preferences.
+
+## Notes about installing mmd_tools:
 
 1. You need to open Blender AFTER installing a new add-on. Blender detects a new add-on when it is starting up. One of the most common errors that people make when installing a Blender add-on is failing to restart Blender.
 
@@ -10,14 +25,14 @@ Notes about installing mmd_tools:
 
 4. Another mistake that a few people make is downloading the old version of mmd_tools by sugiany, which is no longer being developed by sugiany. The powroupi fork of mmd_tools is the version of mmd_tools which you need to download:
 
-https://github.com/powroupi/blender_mmd_tools
+	https://github.com/powroupi/blender_mmd_tools
 
-Direct download link:
+	Direct download link:
 
-https://github.com/powroupi/blender_mmd_tools/archive/dev_test.zip
+	https://github.com/powroupi/blender_mmd_tools/archive/dev_test.zip
 
-The Blender manual page about installing an add-on:
-https://docs.blender.org/manual/en/dev/preferences/addons.html
+	The Blender manual page about installing an add-on:
+	https://docs.blender.org/manual/en/dev/preferences/addons.html
 
 Note that after you install or re-install mmd_tools, you need to set the path to the MMD Tools Shared Toon Texture Folder:  
 https://github.com/powroupi/blender_mmd_tools/wiki/Mmd-Tools-Shared-Toon-Texture-Folder
