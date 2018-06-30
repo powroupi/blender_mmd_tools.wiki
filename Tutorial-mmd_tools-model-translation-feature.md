@@ -1,3 +1,4 @@
+![mmd_tools translation](https://user-images.githubusercontent.com/10057979/42121145-3de396f4-7bf7-11e8-8ba9-2139c6799acc.jpg)  
 You can automatically mass add English names to an MMD model using the mmd_tools Blender add-on (powroupi fork) and an additional translations.csv file. Here are the instructions:  
 
 1. After you have already installed the mmd_tools (powroupi fork) Blender add-on. download this MMD translations dictionary file:  
