@@ -29,4 +29,4 @@ https://github.com/Hogarth-MMD/mmd_tools_translation/archive/master.zip
 
 9. If you use your own custom translations .csv dictionary file, it must have the unicode utf-8 text encoding.  
 
-
+![mmd_tools user preferences](https://user-images.githubusercontent.com/10057979/40235773-491f8040-5a79-11e8-9308-76ffae514e90.jpg)
