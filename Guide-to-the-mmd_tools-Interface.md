@@ -12,5 +12,13 @@
 
 ![export vpd options panel closeup](https://user-images.githubusercontent.com/10057979/42543345-7b3cce6e-8479-11e8-94b4-7145346acdad.jpg)
 
+![mmd_tools panel top closeup](https://user-images.githubusercontent.com/10057979/42543391-abb8d0b0-8479-11e8-86e1-661652b5fedf.jpg)
+
+![mmd_tools panel morph tools rigid bodies joints closeup](https://user-images.githubusercontent.com/10057979/42543399-b17d7938-8479-11e8-82da-3056f1ba68ba.jpg)
+
+![mmd_tools panel materia sorter meshes sorter closeup](https://user-images.githubusercontent.com/10057979/42543403-b6b430a4-8479-11e8-87da-ebc51389be8f.jpg)
+
+
+
 
 
