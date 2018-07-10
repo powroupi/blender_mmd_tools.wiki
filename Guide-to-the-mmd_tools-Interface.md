@@ -8,5 +8,9 @@
 
 ![export vmd options panel closeup](https://user-images.githubusercontent.com/10057979/42543312-50b1a5e8-8479-11e8-9c19-2bbac33a1f86.jpg)
 
+![import vpd options panel closeup](https://user-images.githubusercontent.com/10057979/42543341-73aeb11c-8479-11e8-8c51-2e803f58857a.jpg)
+
+![export vpd options panel closeup](https://user-images.githubusercontent.com/10057979/42543345-7b3cce6e-8479-11e8-94b4-7145346acdad.jpg)
+
 
 
