@@ -1,0 +1,1 @@
+![toggle system console](https://user-images.githubusercontent.com/10057979/42543154-899b5f8a-8478-11e8-8b2a-2e4159726c20.jpg)
