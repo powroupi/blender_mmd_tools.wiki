@@ -26,6 +26,11 @@
 ![mmd bone tools panel closeup](https://user-images.githubusercontent.com/10057979/42543488-1dd848ba-847a-11e8-976c-f36794847a2d.jpg)
 
 
+![mmd camera tools convert button closeup](https://user-images.githubusercontent.com/10057979/42543556-647df67a-847a-11e8-9af2-0b8e81b8b509.jpg)
+
+![convert to mmd camera dialog box closeup](https://user-images.githubusercontent.com/10057979/42543566-6c8d5c02-847a-11e8-9423-3a9968619c98.jpg)
+
+![mmd camera tools closeup](https://user-images.githubusercontent.com/10057979/42543577-765b42c6-847a-11e8-8614-30b189764716.jpg)
 
 
 
