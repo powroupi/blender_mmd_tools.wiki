@@ -19,7 +19,7 @@ https://github.com/powroupi/blender_mmd_tools
 6) In the mmd_tools panel, click on the "Convert Model" button.  
 7) Click OK.  
 8) In the mmd_tools_helper panel, do a mass renaming of bones from "Makehuman MHX bone names" to "MMD English bone names".  
-9) Take a look in the Blender System Console to see if there are any bone names missing from the renamed bones of the armature.  
+9) Take a look in the Blender System Console to see if there are any bone names missing from the renamed bones of the armature. (To open or close the Blender System Console, click Window, Toggle System Console.)  
 10) The root and lower body bones are missing, because the Makehuman MHX armature does not have any bones which are equivalent to those 2 MMD armature bones.  
 11) In the Miscellaneous Tools Panel of mmd_tools_helper, select "Correct MMD Root and Center bones", then click on the "Execute Function" button. Please note that this operator will only run on an mmd_english armature, which is why we previously renamed the bones to MMD English.  
 12) Take a look in the Blender System console to see a message which lists the changes which were just made to your model. It should say "Added MMD root bone."  
