@@ -37,7 +37,7 @@
 
 
 ![mmd material panel mmd texture panel closeup](https://user-images.githubusercontent.com/10057979/42543481-15f5d4fa-847a-11e8-8398-5621f902ba6a.jpg)  
-**MMD Material panel and MMD Texture panel(under Material tab of Properties Window. Mesh object selected to be the active object.)**  
+**MMD Material panel and MMD Texture panel (under Material tab of Properties Window. Mesh object selected to be the active object.)**  
 
 ![mmd bone tools panel closeup](https://user-images.githubusercontent.com/10057979/42543488-1dd848ba-847a-11e8-976c-f36794847a2d.jpg)  
 **MMD Bone Tools panel (under Bone tab of Properties Window. Atmature object selected to be the active object. A bone of the armature selected to be the active bone.)**  
@@ -50,7 +50,7 @@
 **Convert to MMD Camera options dialog box.**  
 
 ![mmd camera tools closeup](https://user-images.githubusercontent.com/10057979/42543577-765b42c6-847a-11e8-8614-30b189764716.jpg)  
-**MMD Camera Tools camera tools control panel (under Object tab of Properties Window. Camera selected to be the active object.)**  
+**MMD Camera Tools camera control panel (under Object tab of Properties Window. Camera selected to be the active object.)**  
 
 
 ![mmd display panel mmd shading panel closeup](https://user-images.githubusercontent.com/10057979/42543634-b7e2af90-847a-11e8-9fe1-3a14f2a86acb.jpg)  
@@ -68,14 +68,18 @@
 ![mmd_tools translation closeup](https://user-images.githubusercontent.com/10057979/42543672-e2363352-847a-11e8-87eb-15dd27d23ad5.jpg)  
 **Translate MMD Model options dialog box.**  
 
-![mmd_tools shared toon texture folder closeup](https://user-images.githubusercontent.com/10057979/42543678-e9713270-847a-11e8-9b57-267c39b42d48.jpg)
+![mmd_tools shared toon texture folder closeup](https://user-images.githubusercontent.com/10057979/42543678-e9713270-847a-11e8-9b57-267c39b42d48.jpg)  
+**mmd_tools Preferences panel in Blender User Preferences, Add-ons.**  
 
-![mmd rigid body panel](https://user-images.githubusercontent.com/10057979/42831002-2c0c05a2-89bb-11e8-8949-f7a28ce32458.jpg)
+![mmd rigid body panel](https://user-images.githubusercontent.com/10057979/42831002-2c0c05a2-89bb-11e8-8949-f7a28ce32458.jpg)  
+**MMD Rigid Body panel (under Object tab of Properties Window. A rigid body selected to be the active object.)**  
 
-![mmd joint panel](https://user-images.githubusercontent.com/10057979/42831012-324d4eb2-89bb-11e8-91af-5e5e4456f5dc.jpg)
+![mmd joint panel](https://user-images.githubusercontent.com/10057979/42831012-324d4eb2-89bb-11e8-91af-5e5e4456f5dc.jpg)  
+**MMD Joint panel (under Object tab of Properties Window. A joint selected to be the active object.**  
 
 
-![blender text editor closeup](https://user-images.githubusercontent.com/10057979/42830879-b8093fbc-89ba-11e8-8057-5dd62c0e7b14.jpg)
+![blender text editor closeup](https://user-images.githubusercontent.com/10057979/42830879-b8093fbc-89ba-11e8-8057-5dd62c0e7b14.jpg)  
+**Blender text editor. Listed in the text editor menu are model comment, model comment English and mmd_tools.translations.fails diagnostic text block.**  
 
 
 
