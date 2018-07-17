@@ -47,9 +47,10 @@
 
 ![mmd_tools shared toon texture folder closeup](https://user-images.githubusercontent.com/10057979/42543678-e9713270-847a-11e8-9b57-267c39b42d48.jpg)
 
-![add rigid body dialog box closeup](https://user-images.githubusercontent.com/10057979/42830861-a611c52c-89ba-11e8-9b4b-10b22e630ee6.jpg)
+![mmd rigid body panel](https://user-images.githubusercontent.com/10057979/42831002-2c0c05a2-89bb-11e8-8949-f7a28ce32458.jpg)
 
-![add joint dialog box closeup](https://user-images.githubusercontent.com/10057979/42830866-acfe784e-89ba-11e8-9273-edc9a043c6ff.jpg)
+![mmd joint panel](https://user-images.githubusercontent.com/10057979/42831012-324d4eb2-89bb-11e8-91af-5e5e4456f5dc.jpg)
+
 
 ![blender text editor closeup](https://user-images.githubusercontent.com/10057979/42830879-b8093fbc-89ba-11e8-8057-5dd62c0e7b14.jpg)
 
