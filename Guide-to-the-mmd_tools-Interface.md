@@ -4,7 +4,8 @@
 ![system console example error message](https://user-images.githubusercontent.com/10057979/42831623-cd9bfce6-89bc-11e8-88eb-de94fe98757f.jpg)   
 ****Error messages and diagnostic information may be printed to the Blender system console.****  
 
-![import pmd or pmx model options panel closeup](https://user-images.githubusercontent.com/10057979/42543275-0d9dd1be-8479-11e8-8d21-fb05a247e0c5.jpg)
+![import pmd or pmx model options panel closeup](https://user-images.githubusercontent.com/10057979/42543275-0d9dd1be-8479-11e8-8d21-fb05a247e0c5.jpg)  
+**Import Model File (.pmd .pmx) options panel.**
 
 ![export pmx options panel closeup](https://user-images.githubusercontent.com/10057979/42543247-df5fa660-8478-11e8-829e-2051b9c20fe6.jpg)
 
