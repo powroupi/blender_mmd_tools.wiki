@@ -8,7 +8,7 @@
 **Import Model File (.pmd .pmx) options panel.**
 
 ![export pmx options panel closeup](https://user-images.githubusercontent.com/10057979/42543247-df5fa660-8478-11e8-829e-2051b9c20fe6.jpg)  
-**Export PMX file (.pmx) options panel.**  
+**Export PMX File (.pmx) options panel.**  
 
 ![import vmd options panel closeup](https://user-images.githubusercontent.com/10057979/42543303-3d6101a0-8479-11e8-8a02-4c52a7d7230f.jpg)  
 **Import VMD File (.vmd) options panel.**  
