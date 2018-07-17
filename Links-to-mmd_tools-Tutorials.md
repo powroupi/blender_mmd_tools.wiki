@@ -21,7 +21,7 @@ https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial:-How-to-convert-a-3D
 Tutorial: mmd_tools model translation feature
 https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial-mmd_tools-model-translation-feature
 
-Guide to the mmd_tools Interface (not finished yet)
+Guide to the mmd_tools Interface  
 https://github.com/powroupi/blender_mmd_tools/wiki/Guide-to-the-mmd_tools-Interface
 
 
