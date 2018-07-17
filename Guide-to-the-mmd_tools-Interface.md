@@ -39,14 +39,18 @@
 ![mmd material panel mmd texture panel closeup](https://user-images.githubusercontent.com/10057979/42543481-15f5d4fa-847a-11e8-8398-5621f902ba6a.jpg)  
 **MMD Material panel and MMD Texture panel(under Material tab of Properties Window. Mesh object selected to be the active object.)**  
 
-![mmd bone tools panel closeup](https://user-images.githubusercontent.com/10057979/42543488-1dd848ba-847a-11e8-976c-f36794847a2d.jpg)
+![mmd bone tools panel closeup](https://user-images.githubusercontent.com/10057979/42543488-1dd848ba-847a-11e8-976c-f36794847a2d.jpg)  
+**MMD Bone Tools panel (under Bone tab of Properties Window. Atmature object selected to be the active object. A bone of the armature selected to be the active bone.)**  
 
 
-![mmd camera tools convert button closeup](https://user-images.githubusercontent.com/10057979/42543556-647df67a-847a-11e8-9af2-0b8e81b8b509.jpg)
+![mmd camera tools convert button closeup](https://user-images.githubusercontent.com/10057979/42543556-647df67a-847a-11e8-9af2-0b8e81b8b509.jpg)  
+**MMD Camera Tools panel Convert button (under Object tab of Properties Window. Camera selected to be the active object.)**  
 
-![convert to mmd camera dialog box closeup](https://user-images.githubusercontent.com/10057979/42543566-6c8d5c02-847a-11e8-9423-3a9968619c98.jpg)
+![convert to mmd camera dialog box closeup](https://user-images.githubusercontent.com/10057979/42543566-6c8d5c02-847a-11e8-9423-3a9968619c98.jpg)  
+**Convert to MMD Camera options dialog box.**  
 
-![mmd camera tools closeup](https://user-images.githubusercontent.com/10057979/42543577-765b42c6-847a-11e8-8614-30b189764716.jpg)
+![mmd camera tools closeup](https://user-images.githubusercontent.com/10057979/42543577-765b42c6-847a-11e8-8614-30b189764716.jpg)  
+**MMD Camera Tools camera tools control panel(under Object tab of Properties Window. Camera selected to be the active object.)**  
 
 
 ![mmd display panel mmd shading panel closeup](https://user-images.githubusercontent.com/10057979/42543634-b7e2af90-847a-11e8-9fe1-3a14f2a86acb.jpg)
