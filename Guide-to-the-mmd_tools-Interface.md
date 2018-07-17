@@ -22,16 +22,22 @@
 ![export vpd options panel closeup](https://user-images.githubusercontent.com/10057979/42543345-7b3cce6e-8479-11e8-94b4-7145346acdad.jpg)  
 **Export VPD File (.vpd) options panel.**  
 
-![mmd_tools panel top closeup](https://user-images.githubusercontent.com/10057979/42543391-abb8d0b0-8479-11e8-86e1-661652b5fedf.jpg)
+![mmd_tools panel top closeup](https://user-images.githubusercontent.com/10057979/42543391-abb8d0b0-8479-11e8-86e1-661652b5fedf.jpg)  
+**mmd_tool panel top.**  
 
-![mmd_tools panel morph tools rigid bodies joints closeup](https://user-images.githubusercontent.com/10057979/42543399-b17d7938-8479-11e8-82da-3056f1ba68ba.jpg)
+![mmd_tools panel morph tools rigid bodies joints closeup](https://user-images.githubusercontent.com/10057979/42543399-b17d7938-8479-11e8-82da-3056f1ba68ba.jpg)  
+**mmd_tools panel Morph Tools panel, Rigid Bodies panel, Joints panel.**  
 
-![mmd_tools panel materia sorter meshes sorter closeup](https://user-images.githubusercontent.com/10057979/42543403-b6b430a4-8479-11e8-87da-ebc51389be8f.jpg)
+![mmd_tools panel material sorter meshes sorter closeup](https://user-images.githubusercontent.com/10057979/42543403-b6b430a4-8479-11e8-87da-ebc51389be8f.jpg)  
+**mmd_tools panel Materials Sorter Meshes Sorter panels.**  
 
 
-![mmd model information panel closeup](https://user-images.githubusercontent.com/10057979/42543471-0c66953c-847a-11e8-8561-28dc8cd81eed.jpg)
+![mmd model information panel closeup](https://user-images.githubusercontent.com/10057979/42543471-0c66953c-847a-11e8-8561-28dc8cd81eed.jpg)  
+**MMD Model Information panel (under Object tab of Properties Window)**  
 
-![mmd material panel mmd texture panel closeup](https://user-images.githubusercontent.com/10057979/42543481-15f5d4fa-847a-11e8-8398-5621f902ba6a.jpg)
+
+![mmd material panel mmd texture panel closeup](https://user-images.githubusercontent.com/10057979/42543481-15f5d4fa-847a-11e8-8398-5621f902ba6a.jpg)  
+**MMD Material panel and MMD Texture panel(under Material tab of Properties Window. Mesh object selected to be the active object.)**  
 
 ![mmd bone tools panel closeup](https://user-images.githubusercontent.com/10057979/42543488-1dd848ba-847a-11e8-976c-f36794847a2d.jpg)
 
