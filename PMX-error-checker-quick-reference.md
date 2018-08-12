@@ -196,7 +196,12 @@ Fix: Rename joints which have duplicate names.
 Fix: Input a different rigid body A name for this joint, which is the name of a rigid body that does exist.  
   
 4. Name of rigid body B of a joint refers to a rigid body which does not exist  
-Fix: Input a different rigid body B name for this joint, which is the name of a rigid body that does exist.  
+Fix: Input a different rigid body B name for this joint, which is the name of a rigid body that does exist. 
+
+### Additional notes:  
+  
+The mmd_tools_helper add-on can be used to automatically fix IK errors and Display Panel errors of an MMD model:  
+https://github.com/Hogarth-MMD/mmd_tools_helper/archive/master.zip   
   
 Disclaimer: I have not exhaustively tested all of these fixes. Some of the fixes are copied from these 2 tutorials:  
   
