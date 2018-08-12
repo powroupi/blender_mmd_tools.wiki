@@ -22,6 +22,9 @@ Tutorial: mmd_tools model translation feature
 https://github.com/powroupi/blender_mmd_tools/wiki/Tutorial-mmd_tools-model-translation-feature
 
 Guide to the mmd_tools Interface  
-https://github.com/powroupi/blender_mmd_tools/wiki/Guide-to-the-mmd_tools-Interface
+https://github.com/powroupi/blender_mmd_tools/wiki/Guide-to-the-mmd_tools-Interface  
+
+PMX error checker quick reference  
+https://github.com/powroupi/blender_mmd_tools/wiki/PMX-error-checker-quick-reference  
 
 
