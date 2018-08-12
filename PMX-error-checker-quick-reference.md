@@ -198,5 +198,13 @@ Fix: Input a different rigid body A name for this joint, which is the name of a 
 4. Name of rigid body B of a joint refers to a rigid body which does not exist  
 Fix: Input a different rigid body B name for this joint, which is the name of a rigid body that does exist.  
   
+Disclaimer: I have not exhaustively tested all of these fixes. Some of the fixes are copied from these 2 tutorials:  
   
+  
+  
+PMX Validation: Every modeler should know and do  
+https://permayuyuko.deviantart.com/journal/PMX-Validation-Every-modeler-should-know-and-do-469367980  
+
+PMD info guide to fixing models [tutorial]  
+https://likeabaka.deviantart.com/journal/PMD-info-guide-to-fixing-models-tutorial-615658649  
   
