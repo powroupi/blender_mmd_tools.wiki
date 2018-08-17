@@ -23,6 +23,6 @@ Jspanese characters, dictionary and Wieger tables
 (Translations based on JMDict Japanese multilingual dictionary)  
 http://www.smartkanji.net
 
-Kanji Romaji Hiragan Convert  
+Nihongo j-talk Kanji Romaji Hiragana Convert  
 https://j-talk.com/convert
 
