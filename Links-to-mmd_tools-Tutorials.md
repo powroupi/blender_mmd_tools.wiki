@@ -28,11 +28,8 @@ PMX error checker quick reference
 https://github.com/powroupi/blender_mmd_tools/wiki/PMX-error-checker-quick-reference  
   
 _  
-  
-MMD2Blender-MMDArt deviantart group gallery  
-https://www.deviantart.com/mmd2blender-mmdart/gallery/  
 
-MMD2Blender-MMDArt deviantart group gallery: MMD-Blender-Tutorials  
+MMD2Blender-MMDArt deviantart group: MMD-Blender-Tutorials  
 https://www.deviantart.com/mmd2blender-mmdart/gallery/64517563/MMD-Blender-Tutorials  
 
 
