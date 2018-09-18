@@ -27,6 +27,9 @@ https://github.com/powroupi/blender_mmd_tools/wiki/Guide-to-the-mmd_tools-Interf
 PMX error checker quick reference  
 https://github.com/powroupi/blender_mmd_tools/wiki/PMX-error-checker-quick-reference  
   
+How to create and edit Material morphs, Group morphs, Bone morphs, UV morphs  
+https://github.com/powroupi/blender_mmd_tools/wiki/How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs  
+  
 _  
 
 MMD2Blender-MMDArt deviantart group: MMD-Blender-Tutorials  
