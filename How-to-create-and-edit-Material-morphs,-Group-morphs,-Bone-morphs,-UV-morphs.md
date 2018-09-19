@@ -42,31 +42,34 @@ The advantage of using a temporary "Work Material" is that you can see the effec
 6. Click [View] to copy the bone pose of your bone morph onto the active armature. You will then see the bones of the armature rotated and/or moved into the bone pose of your active bone morph.  
 7. Edit the armature pose by rotating and/or moving its bones using the tools that Blender provides for this purpose.  
 8. Click [Apply] to store the armature pose into the active bone morph. The data of the active bone morph will then be replaced and overwritten with the data of the armature's pose.  
-9. You can then save the bone pose that you have created by exporting your model to .pmx or by saving a .blend file.  
+10. You can then save the bone pose morph that you have created by exporting your model to a .pmx file or by saving a .blend file.   
   
   
-## How to create and edit a new bone pose morph:  
+
+## How to create a new UV morph:  
+
+1. In the Morph Tools panel of mmd_tools, select the [UV] button, for the UV morphs category of your model's morphs. 
+2. Add a new UV morph by clicking on the + button. A new UV morph will then appear listed immediately below whichever UV morph is active in the list of UV morphs.  
+3. Give your new UV morph a Japanese name and an English name.  
+
+## How to make a copy of an existing UV morph:  
+
+1. In the Morph Tools panel of mmd_tools, select the [UV] category and in the list of UV morphs select the UV morph that you want to make a copy of, to make it the active UV morph.  
+2. At the right side of the mmd_tools Morph Tools panel, click on the arrow to display a list menu. In this list menu, select [Copy Morph]. A copy of your UV morph will then appear listed in the Morph Tools panel. Now you can edit this copy of your UV morph safely, without overwriting and losing the data of your original UV morph.  
+
+## How to edit the active UV morph:
+    
+1. Click [View] to create a temporary UV map of the active UV morph's data.  
+2. Click [Edit] to edit this temporary UV map in Blender's UV Editor. The vertices of the UV morph will be selected in Edit mode of the 3D View window, and in Blender's UV Editor.  
+3. After you have finished editing the UV morph, click [Apply] to replace and overwrite the data of the active UV morph with your new edited UV morph data. (Only the UV morph data of the SELECTED vertices will be applied to the UV morph. If some or all of your UV morph vertices are unselected, just select all vertices of your model's mesh object in Edit Mode before clicking [Apply].)   
+4. Click [Clear] to delete the temporary UV map.  
+5. You can then save the UV morph that you have created by exporting your model to a .pmx file or by saving a .blend file. 
   
-1. Select the armature object of your MMD model to make it the active object.  
-2. Enter Pose mode.  
-3. In the Morph Tools panel of mmd_tools, select the [Bone] button, for the bone morphs category of your model's morphs.  
-4. Add a new bone morph by clicking on the + button. A new bone morph will then appear listed immediately below whichever bone morph is active in the list of bone morphs.  
-5. Give your new bone morph a Japanese name and an English name.  
-6. Immediately below the list box of morphs in the Morph Tools panel, you will see 3 buttons: [View], [Apply], and [Clear]. To edit your new bone morph, you don't need to use any buttons other than these 3 buttons.  
-7. If the bones of your armature already have a pose on them which you DO NOT want to be part of your bone pose morph, click [Clear]. All poses of the selected bones of the active armature will then be cleared and you will see the selected bones reset to their default location, rotation and scale.  
-8. Edit the armature pose by rotating and/or moving its bones using the tools that Blender provides for this purpose.  
-9. Click [Apply] to store the armature pose into the active bone morph. If you have already applied an armature pose into the active bone morph, that data of the active bone morph will then be replaced and overwritten with the data of your armature's current pose.  
-10. You can then save the bone pose that you have created by exporting your model to a .pmx file or by saving a .blend file.   
+
+## Additional Notes:  
   
+To create slider controls for morphs, click on the arrow on the right side of the Morph Tools panel, to display a list menu. Click [Bind] to create morph slider controls for all of the MMD model's morphs. The morph slider control for the active morph will appear immediately below the Morph Tools list box. (At the present time, slider controls for material morphs have not yet been implemented in mmd_tools.)  
   
-## How to edit a UV morph in Blender:  
+To add all morphs into an MMD Display Panel group, click on the arrow at the right side of the mmd_tools Display Panel panel. In the list menu which then appears, click [Load Facial items].  
   
-1. In the mmd_tools Morph Tools panel, select the UV morph that you want to edit.  
-2. Click [View] to create a temporary UV map of the UV morph data.  
-3. Click [Edit] to edit this temporary UV map in Blender's UV Editor. The vertices of the UV morph will be selected in Edit mode of the 3D View window, and in Blender's UV Editor.  
-4. After you have finished editing the UV morph, click [Apply] to add the edited UV morph data into the UV morph of the MMD model.  
-5. Click [Clear] to delete the temporary UV map.  
-  
-(This tutorial information about editing UV morphs is not finished yet.  
-Also to do: Adding images to this tutorial.)  
-  
+
