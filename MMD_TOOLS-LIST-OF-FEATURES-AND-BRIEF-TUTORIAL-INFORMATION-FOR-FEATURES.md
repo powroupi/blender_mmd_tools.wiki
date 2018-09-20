@@ -160,44 +160,40 @@ Control the MMD camera with controls similar the camera controls of MikuMikuDanc
 (After clicking on the Convert button, click OK and these camera controls will appear in this same "MMD Camera Tools" panel, under the camera's object tab in Blender's Properties window.)
 
 
-## 10. MMD_TOOLS SUPPORT FOR EDITING, POSING OR ANIMATING ADVANCED MORPHS (MATERIAL MORPHS, BONE POSE MORPHS, UV MORPHS, GROUP MORPHS)
+## 10. MMD_TOOLS SUPPORT FOR EDITING, POSING OR ANIMATING ADVANCED MORPHS (MATERIAL MORPHS, BONE POSE MORPHS, UV MORPHS, GROUP MORPHS)  
+  
+The data of these morphs is preserved and will be re-exported when a previously imported PMX model is exported from Blender:  
+UV morphs - Yes  
+bone pose morphs - Yes  
+group morphs - Yes  
+material morphs - Yes  
+  
+These morphs can be edited in Blender:  
+UV morphs - Yes  
+bone pose morphs - Yes  
+group morphs - Yes  
+material morphs - Yes  
+  
+(The information in this tutorial tells you how to create and edit Material morphs, Group morphs, Bone morphs and UV morphs:
+https://github.com/powroupi/blender_mmd_tools/wiki/How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs )  
+  
 
-The data of these morphs is preserved and will be re-exported when a previously imported PMX model is exported from Blender:
-UV morphs - Yes
-bone pose morphs - Yes
-group morphs - Yes
-material morphs - Yes
+These morphs can be posed and animated in Blender:  
+UV morphs - Yes  
+bone pose morphs - Yes  
+group morphs - Yes  
+material morphs - No  
+(On the right side of the Morph Tools panel, click on the middle arrow button, then click [Bind] to make the morphs slider controls appear. (The [Create] menu item is only used for testing purposes.))  
+  
+VMD import of animated bone pose morphs - Yes  
+VMD import of animated UV morphs - Yes  
+VMD import of animated group morphs - Yes  
+VMD import of animated Material morphs - No  
 
-These morphs can be edited in Blender:
-UV morphs - Yes
-bone pose morphs - Yes
-group morphs - Yes
-material morphs - Yes
-
-(To edit a UV morph in Blender:
-1. In the mmd_tools Morph Tools panel, select the UV morph that you want to edit.
-2. Click [View] to create a temporary UV map of the UV morph data.
-3. Click [Edit] to edit this temporary UV map in Blender's UV Editor. The vertices of the UV morph will be selected in Edit mode of the 3D View window, and in Blender's UV Editor.
-4. After you have finished editing the UV morph, click [Apply] to add the edited UV morph data into the UV morph of the MMD model. 
-5. Click [Clear] to delete the temporary UV map.)
-
-
-These morphs can be posed and animated in Blender:
-UV morphs - Yes
-bone pose morphs - Yes
-group morphs - Yes
-material morphs - No
-(On the right side of the Morph Tools panel, click on the middle arrow button, then click [Bind] to make the morphs slider controls appear. (The [Create] menu item is only used for testing purposes.))
-
-VMD import of animated bone pose morphs - Yes
-VMD import of animated UV morphs - Yes
-VMD import of animated group morphs - Yes
-VMD import of animated Material morphs - No
-
-VMD export of animated bone pose morphs - Yes
-VMD export of animated UV morphs - Yes
-VMD export of animated group morphs - Yes
-VMD export of animated Material morphs - No
+VMD export of animated bone pose morphs - Yes  
+VMD export of animated UV morphs - Yes  
+VMD export of animated group morphs - Yes  
+VMD export of animated Material morphs - No  
 
 
 ## 11. MMD_TOOLS MODEL JAPANESE TO ENGLISH TRANSLATION FEATURES
