@@ -46,7 +46,13 @@ Dual/bilingual naming of PMD and PMX bones and PMX materials is preserved and wi
 
 Dual/bilingual naming of shape keys(morphs) is preserved and will be re-exported when a previously imported PMX or PMD model is exported from Blender - Yes (with "Morph Tools" panel)
 
-Ability to import SDEF to, and export SDEF from, Blender. Blender does not support SDEF, but an imported pmx model's SDEF data is stored in 3 shape keys.
+Ability to import SDEF to, and export SDEF from, Blender. Yes.  
+(An imported pmx model's SDEF data is stored in 3 shape keys.)  
+  
+Ability to pose and animate an imported PMX model in Blender with SDEF. Yes.  
+(At the bottom right side of the 3D View window is the MMD SDEF Driver panel, with a [Bind] button and an [Unbind] button which you can use to enable or disable SDEF on an imported PMX model, if that model already has SDEF rigging.)  
+  
+
 
 Ability to import and re-export physics objects correctly. Yes.
 
