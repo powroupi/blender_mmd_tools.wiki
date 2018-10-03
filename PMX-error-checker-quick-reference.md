@@ -201,7 +201,10 @@ Fix: Input a different rigid body B name for this joint, which is the name of a 
 ### Additional notes:  
   
 The mmd_tools_helper add-on can be used to automatically fix IK errors and Display Panel errors of an MMD model:  
-https://github.com/Hogarth-MMD/mmd_tools_helper/archive/master.zip   
+https://github.com/Hogarth-MMD/mmd_tools_helper/archive/master.zip 
+
+When correcting invalid faces, or duplicate faces or materials with no faces. you need to select faces, not just select vertices. This image shows how to select faces:  ![selectfaces](https://user-images.githubusercontent.com/10057979/46383521-c9494000-c67e-11e8-9366-ea95ea047641.png)
+  
   
 Disclaimer: I have not exhaustively tested all of these fixes. Some of the fixes are copied from these 2 tutorials:  
   
