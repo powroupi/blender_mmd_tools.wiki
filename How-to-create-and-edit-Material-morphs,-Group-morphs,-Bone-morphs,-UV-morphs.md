@@ -1,4 +1,4 @@
-  
+![material morph editing](https://user-images.githubusercontent.com/10057979/47197486-9a94c000-d334-11e8-98b8-3fbe37ac7fa2.jpg)
   
 ## How to create and edit a material morph using a temporary "Work Material":   
   
@@ -19,8 +19,8 @@
 ## How to create and edit a material morph without using a temporary "Work Material":  
   
 The advantage of using a temporary "Work Material" is that you can see the effect of your material morph being previewed on your model in the 3D View window. You can edit your material morph without creating a "Work Material", however. Simply follow the instructions above, but skip steps 7,9, and 10. In other words, you don't click need to click on these 3 buttons: [Create Work Material], [Apply], [Clear], if you are editing a material morph without using a temporary "Work Material".  
-  
-  
+  ![group morph editing 1 closeup](https://user-images.githubusercontent.com/10057979/47197591-36bec700-d335-11e8-8d4c-5dc1453c2a89.jpg)
+ 
 ## How to create and edit a group morph:  
     
 1. In the Morph Tools panel of mmd_tools, select the [Group] button, for the group morphs category of your model's morphs.  
@@ -31,7 +31,8 @@ The advantage of using a temporary "Work Material" is that you can see the effec
 6. Add another morph, repeating steps 4 to 5, until your group morph is morphing all of the morphs that you want it to morph.  
 7. You can then save this group morph that you have created by exporting your model to a .pmx file or by saving a .blend file.  
   
-  
+![bone morph editing closeup](https://user-images.githubusercontent.com/10057979/47197560-05de9200-d335-11e8-859a-ad1cf631a735.jpg)
+
 ## How to edit an already existing bone pose morph:  
   
 1. Select the armature object of your MMD model to make it the active object.  
@@ -45,6 +46,7 @@ The advantage of using a temporary "Work Material" is that you can see the effec
 10. You can then save the bone pose morph that you have created by exporting your model to a .pmx file or by saving a .blend file.   
   
   
+![uv morph editing closeup](https://user-images.githubusercontent.com/10057979/47197610-4f2ee180-d335-11e8-98d3-76172586b118.jpg)
 
 ## How to create a new UV morph:  
 
