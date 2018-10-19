@@ -113,6 +113,11 @@ Convert materials for Blender's Cycles render engine - Yes
 Toggle the visibility on and off of Mesh, Armature, Rigid Bodies, Joints, Rigid Body names, Joint names, Toon Textures, Sphere Textures - Yes.  
 (Using the MMD Display panel, which is located on the bottom right side of the 3D View in the 3D View Properties panel)  
   
+Preview the toon edge outlines of an imported MMD model in Blender  
+Yes.  
+(In the mmd_tools panel, under Edge Preview, click [Create] to display the toon edge outlines, click [Clean] to remove the toon edge outlines.)    
+  
+  
 ## 6. MMD_TOOLS MODEL ANIMATION FEATURES  
   
 Physics animation in Blender. Yes   
