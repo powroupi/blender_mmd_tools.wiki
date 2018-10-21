@@ -109,7 +109,7 @@ Fix: Either rename or delete the bones which have duplicate names.
 Fix: Edit the bone parent and child references in PMX editor.  
   
 5. Incorrect order of bones   
-Fix: The parent bone should always be listed before its child bone. Re-order bones to fix this error.  
+Fix: The parent bone should always be listed before its child bone. Re-order bones to fix this error. Note that a parent-child pair of bones should be in the same deformation tier.  
   
 6. Index of parent bone refers to a bone which does not exist  
 Fix: Give this bone the index of a parent bone which does exist, or no parent bone(-1).  
@@ -118,7 +118,7 @@ Fix: Give this bone the index of a parent bone which does exist, or no parent bo
 Fix: Give this bone the index of a child or destination bone which does exist, or no child/destination bone.  
   
 8. "Bone hierarchy order check failed". Errors related to "Grant parent" aka "Gr parent" bones. (A bone copies the rotation and/or movement of its "Gr parent" bone.)   
-Fix: A Gr parent bone must be listed before its Gr child bone. Also check that the index of the Gr parent bone refers to a bone which exists. Other Gr parent conflicts may also cause this error.  
+Fix: A Gr parent bone must be listed before its Gr child bone. Also check that the index of the Gr parent bone refers to a bone which exists. Other Gr parent conflicts may also cause this error. Note that a parent-child pair of bones should be in the same deformation tier.    
   
 9. The index of the IK target bone refers to a bone which does not exist  
 Fix: Give the bone the index of an IK target bone which does exist.  
