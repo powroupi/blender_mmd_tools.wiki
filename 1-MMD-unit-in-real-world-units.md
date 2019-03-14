@@ -30,4 +30,5 @@ When we correct for these she is almost exactly 19.75 MMD units tall, as expecte
 
 If you desire to get accurate metric measurements with your imported models in Blender,  
 then change the scale value in the importer to 0.08.  
+
 For exporting realistic metric sized models for use in MMD, use a scale value of 12.5.  
