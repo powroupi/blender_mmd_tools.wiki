@@ -3,7 +3,7 @@
 Knowing the real world equivalent of 1 unit can be useful when using 3D software, especially when converting models and animations from one software to another. Here are some examples:
 
 3ds max 1 unit = 1 meter  
-Blender 1 unit = 1 meter
+Blender 1 unit = 1 meter  
 Bryce 1 unit = 8 feet  
 Cararra 1 unit = 1 inch  
 Cinema 4D 1 unit = 1 meter  
