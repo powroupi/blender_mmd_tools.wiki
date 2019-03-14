@@ -3,6 +3,7 @@
 Knowing the real world equivalent of 1 unit can be useful when using 3D software, especially when converting models and animations from one software to another. Here are some examples:
 
 3ds max 1 unit = 1 meter  
+Blender 1 unit = 1 meter
 Bryce 1 unit = 8 feet  
 Cararra 1 unit = 1 inch  
 Cinema 4D 1 unit = 1 meter  
@@ -16,22 +17,17 @@ Poser 1 unit = 8 feet
 Silo 1 unit = 10 centimeters  
 XSI 1 unit = 2.5 centimeters  
 
-MikuMikuDance.  Strangely, no one seems to know exactly.   
-1 MMD unit = approximately 8 centimeters.  
+MikuMikuDance.
+1 MMD unit = 8 centimeters.  
 1 MMD unit = approximately 3 inches.  
+
 Hatsune Miku's official height is 158 centimeters (approximately 5 feet, 2 inches)  
-Miku herself is a little more than 20 MMD units tall.  
-If we say that Miku is exactly 20 MMD units tall, then:  
-1 MMD unit = 7.9 centimeters and  
-1 MMD unit = 3.11 inches  
+Miku's official model appears to be a little more than 20 MMD units tall.
+But that includes her shoe heels and a bit of floating space above the ground.
+When we correct for these she is almost exactly 19.75 MMD units tall, as expected.
 
 (Each grid square that you see in MikuMikuDance is 5X5 units.)  
 
-Blender also does not seem to have any exact value for its units.  
-The human metarig armature is 1.9347 units tall  
-If 1 Blender unit = 1 meter, then the human metarig armature would be 1.9347 meters tall  
-(about 76 inches = 6 feet 4 inches)  
-If 1 Blender unit = 75 centimeters, then:  
-The human metarig armature would be 1.451 meters tall  
-(about 57 inches = 4 feet 9 inches)  
-
+If you desire to get accurate metric measurements with your imported models in Blender,
+then change the scale value in the importer to 0.08.
+For exporting realistic metric sized models for use in MMD, use a scale value of 12.5.
