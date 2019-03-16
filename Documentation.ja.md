@@ -20,13 +20,11 @@ On installation, mmd\_tools and mmd\_utils tabs will become available from the T
 
 MMD ToolsをBlender 2.78にインストールするには、blender\_mmd\_toolsの下にあるmmd\_toolsフォルダを**<Blender installation path>\2.78\scripts\addons**フォルダにコピーしてください。その後、Blenderのユーザー設定ダイアログにあるアドオンタブからMMD Toolsを有効にしてください。他のBlenderのバージョンでは、バージョン番号のディレクトリ名はそのバージョによって異なります。(例えば、2.73では**<Blender installation path>\2.73\scripts\addons**になるでしょう。
 
-インストールに成功すると、ツールパネルにmmd\_toolsとmmd\_utilsタブが表示され、MMD DisplayとMMD Shardingサブセクションがプロパティシェルフ画面に表示され、MMD MaterialとMMD Textureサブセクションがプロパティウィンドウのマテリアルタブに表示されます。またMMD Model Informationサブセクションがプロパティウィンドウのオブジェクトタブに表示されます。ジョイントまたは剛体を選択したときには、追加のサブセクションがプロパティウィンドウのオブジェクトタブに表示されます。
+複数のバージョンのmmd_toolsをインストールしないでください。それらは競合します。
 
-_(訳注: 現在はmmd\_toolsとmmd\_utilsがMMDタブに統一されています)_
+インストールに成功すると、ツールパネルにMMDタブが表示され、MMD DisplayとMMD Shardingサブセクションがプロパティシェルフ画面に表示され、MMD MaterialとMMD Textureサブセクションがプロパティウィンドウのマテリアルタブに表示されます。またMMD Model Informationサブセクションがプロパティウィンドウのオブジェクトタブに表示されます。ジョイントまたは剛体を選択したときには、追加のサブセクションがプロパティウィンドウのオブジェクトタブに表示されます。
 
-# mmd_tools Toolshelf Tab
-
-_(訳注: このタブは現在はMMDタブに統一されています)_
+# MMD Tab
 
 ## 操作
 	
@@ -281,6 +279,13 @@ If enabled, current model pose will be treated as its rest pose. Useful for impo
 
 有効にした場合、現在のポーズがレストポーズとして扱われます。TスタンスのモーションをAスタンスのモデルにインポートするのに便利です。
 
+#### Mirror Motion / モーションの左右反転
+
+<!--
+If enabled, the motion will be imported by using X-Axis mirror.
+-->
+有効にすると、モーションはX軸で反転されます。
+
 #### Update Scene Settings / シーン設定を更新
 	
 <!--
@@ -353,10 +358,6 @@ This subsection provides a list of joints contained in the selected model.  They
 -->
 
 このサブセクションは、選択したモデルに含まれるジョイントのリストを提供します。それらはこのパネルから素速く選択できます。
-
-# mmd_utils Toolshelf Tab / mmd_utilsツールシェルフタブ
-
-_(訳注: このタブは現在はMMDタブに統一されています)_
 
 ## Material Sorter / 材質順序変更
 	
@@ -730,23 +731,20 @@ mmd\_toolsは現在、MMDモデルの各要素に日本語の名前を使用し�
 ## UV Morphs / UVモーフ
 
 <!--
-mmd_tools has no ability to edit UV morphs, but it will display them properly in animations inside of Blender.  However, any editing, even separating into materials, will destroy all vertex indices in UV morphs.  If you are editing a model in Blender for use in MMD, you're advised to create any UV morphs after completing editing in Blender with a tool such as PMXE.  Alternatively, you may be able to save to .csv and load from .csv in PMXE to restore UV morphs through Blender editing cycles.
+mmd_tools stores UV morph offset data in Vertex Groups with the names in the form of UV_[morph name][axis], axis is one of {'+X', '-X', '+Y', '-Y', '+Z', '-Z', '+W', '-W'}.  To edit UV morphs via mmd_tools in normal way, see tutorial [How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs](https://github.com/powroupi/blender_mmd_tools/wiki/How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs).
 -->
 
-mmd\_toolsにはUVモーフを編集する機能はありませんが、Blender内のアニメーションでは適切に表示されます。
-ただし、材質で分割(**Sparate by Material**)含め、いかなる編集によっても、UVモーフの頂点インデックスが壊れます。
-
-MMDで使用するためにBlenderでモデルを編集する場合は、PMXEなどのツールを使用してBlenderで編集を完了した後に、UVモーフを作成することをお勧めします。
-または、Blenderでの編集のサイクルを通してUVモーフを復元するために、PMXEで.csvに保存/.csvから読み込みすることもできます。
+mmd_toolsはUVモーフオフセットデータをUV_[モーフ名][軸]の頂点グループに格納します。軸は{'+X', '-X', '+Y', '-Y', '+Z', '-Z', '+W', '-W'}のいずれかです。
+mmd_toolsで通常の方法でUVモーフを編集するには、チュートリアル[How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs](https://github.com/powroupi/blender_mmd_tools/wiki/How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs)を参照してください。
 
 ## Rigify
 
 <!--
-mmd_tools creates custom bone properties that can cause errors when generating a rig from a Metarig with the Rigify add-on.  To prevent errors, please disable mmd_tools whenever using Rigify.
+mmd_tools creates custom bone properties that can cause errors when generating a rig from a Metarig with the Rigify add-on.  To prevent errors, please click [Apply]/[Clean] Bone Constraints via mmd_tools Operator panel or disable mmd_tools whenever using Rigify.
 -->
 
 mmd\_toolsは、Rigifyアドオンを使用してMetarigからリグを生成するときにエラーを引き起こす原因となるカスタムボーンプロパティを作成します。
-エラーを防ぐために、Rigifyを使用するたびにmmd\_toolsを無効にしてください。
+エラーを防ぐには、mmd_tools操作パネルでBone Constraintsの[適用]/[クリーン]をクリックするか、Rigifyを使用するたびにmmd_toolsを無効にしてください。
 
 ## Registering frames for morphs other than vertex morphs / 頂点モーフ以外のモーフのキーフレーム登録
 
