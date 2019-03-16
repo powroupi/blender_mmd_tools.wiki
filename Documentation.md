@@ -130,6 +130,10 @@ If a *Margin* is specified, a number of empty frames (equal to the *Margin*) wil
 
 If enabled, current model pose will be treated as its rest pose. Useful for importing T-pose based motion to A-pose based model, etc.
 
+#### Mirror Motion
+	
+If enabled, the motion will be imported by using X-Axis mirror.
+
 #### Update Scene Settings
 	
 If enabled, this will tell Blender to use 30 frames per second.  The frame range will also be expanded as necessary to include the complete imported motion.
