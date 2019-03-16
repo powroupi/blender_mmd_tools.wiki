@@ -316,11 +316,11 @@ mmd_tools currently uses Japanese names for elements of MMD models, but you may 
 
 ## UV Morphs
 
-mmd_tools has no ability to edit UV morphs, but it will display them properly in animations inside of Blender.  However, any editing, even separating into materials, will destroy all vertex indices in UV morphs.  If you are editing a model in Blender for use in MMD, you're advised to create any UV morphs after completing editing in Blender with a tool such as PMXE.  Alternatively, you may be able to save to .csv and load from .csv in PMXE to restore UV morphs through Blender editing cycles.
+mmd_tools stores UV morph offset data in Vertex Groups with the names in the form of UV_[morph name][axis], axis is one of {'+X', '-X', '+Y', '-Y', '+Z', '-Z', '+W', '-W'}.  To edit UV morphs via mmd_tools in normal way, see tutorial [How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs](https://github.com/powroupi/blender_mmd_tools/wiki/How-to-create-and-edit-Material-morphs,-Group-morphs,-Bone-morphs,-UV-morphs).
 
 ## Rigify
 
-mmd_tools creates custom bone properties that can cause errors when generating a rig from a Metarig with the Rigify add-on.  To prevent errors, please disable mmd_tools whenever using Rigify.
+mmd_tools creates custom bone properties that can cause errors when generating a rig from a Metarig with the Rigify add-on.  To prevent errors, please click [Apply]/[Clean] Bone Constraints via mmd_tools Operator panel or disable mmd_tools whenever using Rigify.
 
 ## Registering frames for morphs other than vertex morphs
 
