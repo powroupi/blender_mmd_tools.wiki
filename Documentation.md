@@ -242,6 +242,10 @@ When an MMD-style model is selected, the *MMD Display* subsection of the Propert
 
 *MMD Shading* allows you to choose two alternate shading styles for your MMD models.  *GLSL* uses the same system as Blender's GLSL shading and adds a hemispheric light to the scene to more closely resemble default MMD lighting.  *Shadeless* is a style that ignores shadowing, shading only via any Toon texture.  *Reset* will reset shading to default Blender shading and return Viewport Shading to Solid.  Unlike *MMD Display*, *MMD Shading* options will affect the entire scene, and not just a selected model.  Note that missing texture images under either of these shading modes will create a magenta warning, when they won't under the default Blender shader.
 
+## MMD SDEF Driver
+
+When an MMD-style model is selected, the *MMD SDEF Driver* subsection of the Properties shelf allows binding/unbinding MMD SDEF data of selected mesh objects. Enable [Auto Run Python Scripts](https://docs.blender.org/manual/en/latest/preferences/file.html#auto-execution) is required for proper functionality.
+
 # Add-on Preferences
 
 By clicking the triangle to the left of mmd_tools's entry in the Add-ons tab of the User Preferences dialog, you may access version information and preferences.
