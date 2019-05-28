@@ -36,6 +36,13 @@ This creates the heirarchy structure necessary to the successful export of an MM
 
 このボタンは、MMD形式のモデルを正常にエクスポートするのに必要な階層構造、MMDで必須となる全ての親ボーンを作成します。Import Model(下記)とともにこれはmmd\_toolsが認識できるMMD形式のモデルを作成する方法のひとつです。この機能ではメッシュは作成されません。この構造にメッシュを追加するには、Attach Meshes to Model(下記)を使用します。
 
+### Convert Model / モデル変換
+
+mmd_tools外で作られた既存のBlenderモデルをmmd_toolsで扱える形式に変換します。（実験的）
+
+(アーマチュアｰ>Create MMD Model以外の方法で作ったモデルに使用します。
+ モデルがこの方法で作られていない場合、エクスポートボタンが無効になっています。)
+
 ### Convert Materials for Cycles / Cycles用にマテリアルを変換
 
 <!--
