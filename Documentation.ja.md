@@ -194,7 +194,7 @@ Applies a scale (centered on the origin) to all elements of the model.  Smaller 
 指定された拡大率をモデルの全ての要素に適用します(原点を中心)。小さな値を指定するとエクスポートされるモデルは小さくなります。デフォルト値は1.0です。
 
 
-_(訳注: インポート時に1より小さな値で取り込んだ場合は、元のサイズでエクスポートするには大きな値を指定する必要があります。0.2でインポートした場合、エクスポートでは1/0.2を指定します)_
+訳注: インポート時に1より小さな値で取り込んだ場合は、元のサイズでエクスポートするには大きな値を指定する必要があります。0.2でインポートした場合、エクスポートでは1/0.2を指定します。
 
 #### Copy Textures / テクスチャをコピー
 			
@@ -237,7 +237,11 @@ As with importing a model.  If enabled, a log file will be written to the destin
 
 モデルをインポートする場合と同様です。有効にするとログファイルが出力ディレクトリに書き出されます。
 
-### Import Motion / モーションをインポート
+#### IKのエクスポート
+
+IKはMMDのIKの仕様上、チェーンの先(子)ボーンが必要なようです。エクスポートできなかった場合、ログファイルかコンソールにメッセージが出ています。
+
+## Import Motion / モーションをインポート
 	
 <!--
 Allows you to load a **.vmd** file as a set of animation keyframes into Blender.  To load an animation, begin by selecting a valid MMD model, such as one that has been imported, by selecting the base parent object from the Outliner (see below).  Then *Import Motion*.
@@ -398,6 +402,8 @@ Using the information in the *MMD Material* subsection of the Material tab of th
 注意として、このセクション内のいずれかのパラメータを変更すると、Blenderレンダーとエクスポートされたモデルの両方に影響しますが、Blender固有のパラメータを変更するとBlenderレンダーに影響しますが、エクスポートされるモデルには影響しません。例えば、*MMD Material*の*Specular Color*フィールドを変更するとBlenderのスペキュラー色（スペキュラーサブセクションのスペキュラー色フィールド）が変更されますが、Blenderのスペキュラー色を変更しても*MMD Material*の*Specular Color*は変更されません。
 *Edge Line*は、mmd\_toolsによるBlenderレンダリングでは実装されていませんが、*MMD Material*サブセクションで行われたエッジ関連の変更は、エクスポートされたモデルに影響します。
 
+訳注: エッジ(輪郭線)は、MMDタブのEdge preview > Createで確認できるようになっています。頂点ごとのエッジ倍率はmmd_edge_scale頂点グループを使用します。
+
 ### MMD Texture / MMDテクスチャ
 	
 <!--
@@ -407,6 +413,8 @@ The *MMD Texture* subsection of Materials allows specification of the fields and
 Materialsの*MMD Texture*サブセクションでは、MMDモデルのテクスチャに使用されるフィールドとフラグを指定できます。
 上記の*MMD Material*設定と同じように、mmd\_toolsはこのサブセクションで行った変更をBlenderの他の要素に伝播しますが、その逆はありません。
 つまり、*MMD Texture*の*Shere blend mode*を変更するとBlenderのレンダリングに影響しますが、テクスチャタブ/影響のブレンドモードを変更してBlenderのレンダリングを変更しても、*MMD Texture*設定やエクスポートされたモデルには影響しません。
+
+訳注: Use shared Toon Textureは、MMDの標準Toonを使います。この画像はmmd_toolsには含まれていないので、テクスチャなし(紫色)になる場合は、アドオン設定の[Shared Toon Texture Folder](#shared-toon-texture-folder--共通toonマップフォルダ)を設定して下さい。
 
 ## Object / オブジェクト
 
@@ -582,7 +590,7 @@ This allows you to specify the folder where csv dictionaries are located so that
 
 内部辞書の代わりにカスタム辞書を使用して名称を変換できるようにCSV辞書があるフォルダを指定できます。
 
-_(訳注: ボーンや材質などの日本語名称をそれが読めない人やシステム上の制限を理由に英語に翻訳するのに辞書を使用しています)_
+_(訳注: インポート時にボーンなどの名称を定義したルールで置換するのに使用します)_
 
 ## SDEF
 
