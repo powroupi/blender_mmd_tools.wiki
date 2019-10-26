@@ -4,9 +4,12 @@
 
 # Installation
 
-To install MMD Tools to Blender 2.78, copy the "mmd_tools" folder, contained inside the blender_mmd_tools folder, to **<Blender installation path>\2.78\scripts\addons**, then enable MMD Tools in Blender from the Add-ons tab of the User Preferences dialog. For other versions the version number directory will vary according to that version (E.g. in 2.73 the path will be **<Blender installation path>\2.73\scripts\addons**).
+To install MMD Tools to Blender 2.78, copy the "**mmd_tools**" folder, contained inside the blender_mmd_tools folder, to **<Blender installation path>\2.78\scripts\addons**, then enable MMD Tools in Blender from the Add-ons tab of the User Preferences dialog. For other versions the version number directory will vary according to that version (E.g. in 2.73 the path will be **<Blender installation path>\2.73\scripts\addons**).
 
-**Please DO NOT install multiple versions of `mmd_tools`**, they will conflict each other.
+ - Installation Nodes:
+   - **Please DO NOT install multiple versions of `mmd_tools`**, they will conflict each other.
+   - **Please DO NOT rename `mmd_tools` folder to any other names**, otherwise it will not work.
+   - Do not directly install the zip file you downloaded. Extract & Copy the **mmd_tools** folder contained inside the zip file to Blender's addon path instead. (see [3rd Party Add-ons](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#rd-party-add-ons) & [Add-on Directory](https://docs.blender.org/manual/en/latest/advanced/blender_directory_layout.html))
 
 On installation, `MMD` tabs will become available from the Tool panel, `MMD Display`/`MMD Shading`/`MMD SDEF Driver` subsections will appear on the Properties shelf, `MMD Material` and `MMD Texture` subsections will open for the Materials section of the Properties window, and a `MMD Model Information` subsection will open for the Object section of the Properties window.  When a joint or rigid body is selected, additional subsections will open in the Object tab of the Properties window.
 
