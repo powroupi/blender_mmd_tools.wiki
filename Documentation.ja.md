@@ -18,9 +18,12 @@ To install MMD Tools to Blender 2.78, copy the "mmd_tools" folder, contained ins
 On installation, mmd\_tools and mmd\_utils tabs will become available from the Tool panel, MMD Display and MMD Shading subsections will appear on the Properties shelf, MMD Material and MMD Texture subsections will open for the Materials section of the Properties window, and a MMD Model Information subsection will open for the Object section of the Properties window.  When a joint or rigid body is selected, additional subsections will open in the Object tab of the Properties window.
 -->
 
-MMD ToolsをBlender 2.78にインストールするには、blender\_mmd\_toolsの下にあるmmd\_toolsフォルダを**<Blender installation path>\2.78\scripts\addons**フォルダにコピーしてください。その後、Blenderのユーザー設定ダイアログにあるアドオンタブからMMD Toolsを有効にしてください。他のBlenderのバージョンでは、バージョン番号のディレクトリ名はそのバージョによって異なります。(例えば、2.73では**<Blender installation path>\2.73\scripts\addons**になるでしょう。
+MMD ToolsをBlender 2.78にインストールするには、blender\_mmd\_toolsの下にある`mmd_tools`フォルダを**<Blender installation path>\2.78\scripts\addons**フォルダにコピーしてください。その後、Blenderのユーザー設定ダイアログにあるアドオンタブからMMD Toolsを有効にしてください。他のBlenderのバージョンでは、バージョン番号のディレクトリ名はそのバージョによって異なります。(例えば、2.73では**<Blender installation path>\2.73\scripts\addons**になるでしょう。
 
-複数のバージョンのmmd_toolsをインストールしないでください。それらは競合します。
+- インストールの注意事項
+  - **複数の`mmd_tools`のバージョンをインストールしないで下さい**。それらは互いに競合します。
+  - **`mmd_tools`フォルダの名前をリネームしないで下さい**。それ以外では動作しません。
+  - ダウンロードしたzipファイルを直接インストールしないで下さい。展開して含まれている`mmd_tools`フォルダーをBlenderのアドオンパスコピーします。(参照: [3rd Party Add-ons](https://docs.blender.org/manual/en/latest/editors/preferences/addons.html#rd-party-add-ons) & [Add-on Directory](https://docs.blender.org/manual/en/latest/advanced/blender_directory_layout.html))
 
 インストールに成功すると、ツールパネルにMMDタブが表示され、MMD DisplayとMMD Shardingサブセクションがプロパティシェルフ画面に表示され、MMD MaterialとMMD Textureサブセクションがプロパティウィンドウのマテリアルタブに表示されます。またMMD Model Informationサブセクションがプロパティウィンドウのオブジェクトタブに表示されます。ジョイントまたは剛体を選択したときには、追加のサブセクションがプロパティウィンドウのオブジェクトタブに表示されます。
 
