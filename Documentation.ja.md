@@ -18,7 +18,7 @@ To install MMD Tools to Blender 2.78, copy the "mmd_tools" folder, contained ins
 On installation, mmd\_tools and mmd\_utils tabs will become available from the Tool panel, MMD Display and MMD Shading subsections will appear on the Properties shelf, MMD Material and MMD Texture subsections will open for the Materials section of the Properties window, and a MMD Model Information subsection will open for the Object section of the Properties window.  When a joint or rigid body is selected, additional subsections will open in the Object tab of the Properties window.
 -->
 
-MMD ToolsをBlender 2.78にインストールするには、blender\_mmd\_toolsの下にある`mmd_tools`フォルダを**<Blender installation path>\2.78\scripts\addons**フォルダにコピーしてください。その後、Blenderのユーザー設定ダイアログにあるアドオンタブからMMD Toolsを有効にしてください。他のBlenderのバージョンでは、バージョン番号のディレクトリ名はそのバージョによって異なります。(例えば、2.73では**<Blender installation path>\2.73\scripts\addons**になるでしょう。
+MMD ToolsをBlender 2.78にインストールするには、blender\_mmd\_toolsの下にある`mmd_tools`フォルダを **<Blender installation path>\2.78\scripts\addons**フォルダにコピーしてください。その後、Blenderのユーザー設定ダイアログにあるアドオンタブからMMD Toolsを有効にしてください。他のBlenderのバージョンでは、バージョン番号のディレクトリ名はそのバージョによって異なります。(例えば、2.73では **<Blender installation path>\2.73\scripts\addons**になるでしょう。
 
 - インストールの注意事項
   - **複数の`mmd_tools`のバージョンをインストールしないで下さい**。それらは互いに競合します。
@@ -253,7 +253,7 @@ Motions can also be imported onto Camera objects.  This will convert them to MMD
 -->
 
 **.vmd**ファイルを一連のアニメーションキーフレームとしてBlenderに読み込むことが出来ます。 
-アニメーションを読み込むには、まずにインポートされたモデルなど有効なMMDモデルをアウトライナーからベース親オブジェクトを選択する(下記)などで選択します。次に*Import Motion*をクリックし、適切な**.vmd**を選択します。
+アニメーションを読み込むには、まずにインポートされたモデルなど有効なMMDモデルをアウトライナーからベース親オブジェクトを選択する(下記)などで選択します。次に*Import Motion*をクリックし、適切な **.vmd**を選択します。
 
 
 _(訳注: ボーンアニメーションはアーマチュアを選択してインポート、モーフはメッシュを選択してインポートできます。表情がボーンモーフで作られている場合は、Morph Tool→▼→Bindでドライバを作ってから、.placeholderを選択してインポートできます）_
