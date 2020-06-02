@@ -442,7 +442,7 @@ Build済みまたは未Buildの剛体オブジェクトの情報が含まれま�
 
 一部の変更は剛体がBuildされているかに関わらず有効ですが、変更されないものもあります。このサブセクションを変更した後は、剛体を再Buildすることをお勧めします。
 
-訳注: 剛体コリジョンはBlenderとMMDで仕組みが異なります。Blenderでは衝突する剛体のグループ(Collision Group)を定義しますが、MMDでは衝突しない剛体のグループ(Collision Group Mask)を定義します。mmd\_toolsはMMDの剛体コリジョンをシミュレートするために剛体ごとにtemporary/ncc\*の剛体コンストレイントにより衝突の無効化を行います。この設定は剛体ごとに行われるため、通常のBlender上での剛体シミュレーションよりも処理が重くなります。この理由で剛体の距離がある程度離れていると非衝突処理を行わないようになっているようです。この距離は、[model.py L852](https://github.com/powroupi/blender_mmd_tools/blob/a0d7131fa7a49ee28318377c545b5fc16ea548cf/mmd_tools/core/model.py#L852)のdistance_of_ignore_collisions=1.5でここを1000など適当に大きくして剛体Buildするとすべて処理されるようになります。PMXに出力する予定がある場合は、Blenderのコリジョングループは触らずに、MMD Rigid BodyのCollision Group Maskを変更してください。
+訳注: 剛体コリジョンはBlenderとMMDで仕組みが異なります。Blenderでは衝突する剛体のグループ(Collision Group)を定義しますが、MMDでは衝突しない剛体のグループ(Collision Group Mask)を定義します。mmd\_toolsはMMDの剛体コリジョンをシミュレートするために剛体ごとにtemporary/ncc\*の剛体コンストレイントにより衝突の無効化を行います。この設定は剛体ごとに行われるため、通常のBlender上での剛体シミュレーションよりも処理が重くなります。この理由で剛体の距離がある程度離れていると非衝突処理を行わないようになっています。この距離は、アドオン設定の`Non-Collision Threshold`にあります。ここを適当に大きくして剛体Buildするとすべて処理されるようになります。PMXに出力する予定がある場合は、Blenderのコリジョングループは触らずに、MMD Rigid BodyのCollision Group Maskを変更してください。
 
 ### MMD Joint / MMDジョイント
 	
