@@ -54,6 +54,8 @@ Cycles is an alternate renderer for Blender that handles materials differently t
 
 Cyclesは、Blenderの内部レンダリングエンジンとは異なるマテリアルを扱える代替のレンダリングエンジンです。*Convert Materials for Cycles*ボタンは、選択中のMMD形式モデルの材質設定をCyclesで扱える形式に変換します。
 
+訳注: 左下に表示されるオプションで`Convert to Principled BSDF`を選択するとUV,Texture,Principled BSDFのみの構成に変換されます（Blenderでレンダリングする場合や他の形式でエクスポートする場合などPMXにエクスポートする予定がない場合に使用します）。
+
 ### Separate By Materials / 材質で分割
 
 <!--
