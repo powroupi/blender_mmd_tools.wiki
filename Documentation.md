@@ -265,6 +265,10 @@ When a *Base Texture Folder* has been specified, mmd_tools will be used to deter
 
 This allows you to specify the folder where csv dictionaries are located so that you can use custom dictionary instead of internal dictionary to translate names.
 
+## Non-Collision Threshold
+
+This allows you to specify the distance threshold for creating extra non-collision constraints while building physics. The larger the value you specify, the more extra non-collision constraints may be created.
+
 # Known Issues and Common Problems
 
 ## Texture Export
