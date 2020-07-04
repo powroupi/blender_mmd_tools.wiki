@@ -311,7 +311,7 @@ Rigid bodies that are generated in Blender may need some time to adapt to an imp
 
 ## Pasting Flipped Poses
 	
-Pasting flipped poses in Blender may lead to inappropriately renamed bones.  For now, you are advised to avoid pasting flipped poses.  If this is unacceptable, you may find that importing models and motions with Renamed Bones enabled solves the issue.
+Pasting flipped poses in Blender may lead to inappropriately renamed bones.  For now, you are advised to avoid pasting flipped poses.  If this is unacceptable, you may find that importing models and motions with Renamed Bones enabled solves the issue.  In Edit mode of an armature object, [\[Armature\]->\[Symmetrize\]](https://docs.blender.org/manual/en/2.83/animation/armatures/bones/editing/symmetrize.html) may lead to the same issue on Blender 2.83+, you may use [X-Axis Mirror](https://docs.blender.org/manual/en/2.83/animation/armatures/posing/tool_settings.html#x-axis-mirror) as an alternative tool.
 
 ## Lat models
 	
