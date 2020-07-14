@@ -787,3 +787,31 @@ mmd\_toolsは、適切に名前が付けられたシェイプキーが存在す�
 あらゆる種類のモーフをフレームに登録したい場合で独自のドライバを作成する場合は、それらの登録を捕捉ために適切な名前のシェイプキー（おそらくベースシェイプキーのただのコピー）を作成することを検討してください。
 
 他のプロパティのためにドライバのシェイプキー登録を使う方法については、https://blender.stackexchange.com/questions/42390/how-can-i-set-a-shape-key-value-to-be-a-drivers-variable を参照してください。
+
+# その他情報
+
+issue等で出た話で必要そうなことがあれば追記します。
+
+## mmd_toolsで独自のシェーダーを使う（エクスポートにMMD Matrialも使う）
+
+現在独自のシェーダーをmmd_toolsで使う方法としてmmd_toolsがマテリアルに使用するMMDShaderDevとMMDTexUVグループノードを編集してスタートアップファイルに保存する方法があります。
+mmd_toolsはMMDShaderDev、MMDTexUVという名前のグループノードがあれば新規に作成せずそれを使用します。
+mmd_toolsが使用するシェーダーの置き換えが出来ます。
+
+まずMMDShaderDev、MMDTexUVを編集する用のプロジェクトを作りノードを編集します。
+
+1. 新規作成
+2. ノードの編集・確認に使うMMDモデルをインポート
+3. シェーダーエディタを開きMMDShaderDev、MMDTexUVをタブキーで編集モードにして中身を編集
+4. 保存
+
+例としてMMDShaderDev内のディフューズBSDFを放射シェーダーに置き換えて、MMDTextUV内のマッピングノードの回転をY=-17 Z=37に置き換えました。
+
+次にスタートアップファイルに作成したMMDShaderDevとMMDTextUVをアペンドとして上書き保存します。
+
+1. 新規作成
+2. ファイル > アペンド > 作成したプロジェクト > NodeTree > MMDShaderDevとMMDTextUVを選択してアペンド
+3. ファイル > デフォルト > スタートアップファイルの保存
+
+この後で新規に作成したプロジェクトでは変更したMMDShaderDevとMMDTextUVが使われるようになります。
+制限は、グループノードの入出力をMMDShaderDevと同じに保つことですが、MMDを目的にすると同じになるのではと思います(入力を増やすのは問題ないと思います)。
