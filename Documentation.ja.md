@@ -792,7 +792,7 @@ mmd\_toolsは、適切に名前が付けられたシェイプキーが存在す�
 
 issue等で出た話で必要そうなことがあれば追記します。
 
-## mmd_toolsで独自のシェーダーを使う（エクスポートにMMD Matrialも使う）
+## mmd_toolsで独自のシェーダーを使う（エクスポートにMMD Materialも使う）
 
 現在独自のシェーダーをmmd_toolsで使う方法としてmmd_toolsがマテリアルに使用するMMDShaderDevとMMDTexUVグループノードを編集してスタートアップファイルに保存する方法があります。
 mmd_toolsはMMDShaderDev、MMDTexUVという名前のグループノードがあれば新規に作成せずそれを使用します。
