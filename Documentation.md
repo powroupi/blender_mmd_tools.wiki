@@ -179,6 +179,10 @@ For situations where it is important (generally having to do with transparency),
 	
 *Meshes Sorter* allows rapid selection of any of the sub-objects of an MMD model, for use after it has been separated by materials.  Changes to the order of the meshes will be maintained through exports or *Join Meshes* (above).
 
+## Bone Order
+	
+*Bone Order* allows you to check the bone properties that affect the model's behavior on the MMD which uses different bone system. The bone order is stored in the vertex groups of the first mesh object which has a modifier named `mmd_bone_order_override` on it of your model. Although you can rearrange bones in Blender via this panel, PMXEditor is a better choice since you can check the result immediately.
+
 # Properties Window
 ## Materials
 ### MMD Material
